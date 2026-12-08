@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-08T03:13:52.876Z",
+  "checked": "2026-12-08T03:18:54.810Z",
   "sites": [
     {
       "name": "arblxcmp.site",
       "url": "https://arblxcmp.site",
       "up": true,
       "code": 200,
-      "ms": 334
+      "ms": 275
     }
   ]
 }
