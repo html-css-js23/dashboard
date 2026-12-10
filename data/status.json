@@ -1,12 +1,13 @@
 {
-  "checked": "2026-12-10T14:48:56.521Z",
+  "checked": "2026-12-10T14:53:58.479Z",
   "sites": [
     {
       "name": "arblxcmp.site",
       "url": "https://arblxcmp.site",
-      "up": true,
-      "code": 200,
-      "ms": 278
+      "up": false,
+      "code": null,
+      "ms": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     }
   ]
 }
